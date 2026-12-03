@@ -1,0 +1,20 @@
+Date,Category,Description,Amount,Merchant
+2026-01-02,Food,Groceries,1250,Supermarket
+2026-01-03,Transport,Bus pass,600,Monthly pass
+2026-01-04,Utilities,Electricity bill,1850,Home
+2026-01-05,Food,Lunch,220,Cafe
+2026-01-06,Entertainment,Movie ticket,350,Cinema
+2026-01-07,Food,Vegetables,,Market
+2026-01-08,,Household supplies,780,Store
+2026-01-09,Health,Medicine,430,Pharmacy
+2026-01-10,Transport,Auto fare,180,Local travel
+2026-01-11,Education,Notebook,0,Stationery
+2026-01-12,Food,Dinner,410,Restaurant
+2026-01-13,Utilities,Internet bill,999,Home
+2026-01-14,Entertainment,Streaming,299,Online
+2026-01-15,Health,Clinic visit,-150,Clinic
+2026-01-16,Food,Snacks,not available,Bakery
+2026-01-17,Transport,Fuel,1200,Petrol station
+2026-01-02,Food,Groceries,1250,Supermarket
+2026-01-19,Education,Course material,950,
+,Food,Fruit,320,Market
